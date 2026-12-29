@@ -1,12 +1,9 @@
-title: DJLabs — Embedded Systems Engineering
-tagline: Deep embedded software expertise for medical, industrial, automotive, and IoT
+title: DJLabs
+tagline: Embedded firmware and industrial electronics repair
 description: >-
-  DJLabs is a founder-led embedded systems consultancy. Deep expertise in
-  RTOS, bare-metal firmware, device drivers, BSP, and embedded
-  architecture for companies building reliable products in medical,
-  industrial, automotive, and IoT.
-url: https://djlabs.dev
-logo: /assets/images/djlabs-logo.svg
+  Embedded engineering company in Poland. Bare-metal and RTOS firmware,
+  industrial electronics repair and automation.
+url: https://djlabs.pl
 lang: en
 
 # Build settings
@@ -58,6 +55,16 @@ defaults:
       type: authors
     values:
       layout: author
+
+  # Empty until the first post. Remove these two when the blog starts.
+  - scope:
+      path: "blog"
+    values:
+      sitemap: false
+  - scope:
+      path: "blog.md"
+    values:
+      sitemap: false
 
 # Plugins
 plugins:

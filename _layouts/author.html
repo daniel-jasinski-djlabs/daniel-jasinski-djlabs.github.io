@@ -4,16 +4,16 @@ layout: default
 
 <article>
   <div class="page-header">
-    <div class="container">
+    <div class="container container--article">
       <h1>{{ page.name }}</h1>
       {% if page.role %}
-        <p>{{ page.role }}</p>
+        <p>{% if site.active_lang == 'pl' %}{{ page.role_pl }}{% else %}{{ page.role }}{% endif %}</p>
       {% endif %}
     </div>
   </div>
 
-  <div class="container container--article section content">
-    {{ page.bio | markdownify }}
+  <div class="container container--article content">
+    {% if site.active_lang == 'pl' %}{{ page.bio_pl | markdownify }}{% else %}{{ page.bio | markdownify }}{% endif %}
 
     {% assign author_posts = site.posts | where: 'author', page.slug %}
     {% if author_posts.size > 0 %}

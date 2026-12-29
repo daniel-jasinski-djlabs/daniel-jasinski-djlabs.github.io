@@ -1,61 +1,25 @@
 ---
 title: Contact
-subtitle: Talk to an engineer about your embedded project
+subtitle: Enquiries are welcome in English and Polish.
 description: >-
-  Get in touch with DJLabs to discuss your embedded software project.
-  Send a message directly to start the conversation.
+  Contact DJLabs about a machine fault, an electronics repair or a firmware
+  project.
 permalink: /contact/
 lang: en
 ---
 
-<div class="contact-layout section" markdown="1">
+<p class="email"><a href="mailto:contact@djlabs.pl">contact@djlabs.pl</a></p>
 
-<div class="contact-methods" markdown="1">
+## Repairs and faults
 
-<div class="contact-method">
-  <span class="contact-method__icon" aria-hidden="true">✉️</span>
-  <h3>Send a Message</h3>
-  <p>
-    Prefer to write? Send us a detailed message about your project.
-  </p>
-  <a href="mailto:contact@djlabs.pl">contact@djlabs.pl</a>
-</div>
+Please include the make and type of the machine or module, the alarm code, your location and a phone number, and attach photos of the nameplate and the fault. The full list is on the [repairs page](/repairs/#what-to-send).
 
-</div>
+## Firmware and hardware projects
 
-<form action="https://formspree.io/f/xxxxxxxx" method="POST" class="form" aria-label="Contact form">
-  <div class="form__group">
-    <label for="name" class="form__label">Name <span aria-hidden="true">*</span></label>
-    <input type="text" id="name" name="name" required class="form__input" placeholder="Your full name" autocomplete="name">
-  </div>
+Please include the project goal, the MCU or SoC and RTOS (if selected), the state of the hardware and the expected deadline. A general description is sufficient at first. Details can be discussed under an NDA.
 
-  <div class="form__group">
-    <label for="email" class="form__label">Email <span aria-hidden="true">*</span></label>
-    <input type="email" id="email" name="email" required class="form__input" placeholder="you@example.com" autocomplete="email">
-  </div>
+## Company details
 
-  <div class="form__group">
-    <label for="company" class="form__label">Company <span class="form__hint">(optional)</span></label>
-    <input type="text" id="company" name="company" class="form__input" placeholder="Company name" autocomplete="organization">
-  </div>
-
-  <div class="form__group">
-    <label for="subject" class="form__label">Subject <span aria-hidden="true">*</span></label>
-    <input type="text" id="subject" name="subject" required class="form__input" placeholder="What is this about?">
-  </div>
-
-  <div class="form__group">
-    <label for="message" class="form__label">Message <span aria-hidden="true">*</span></label>
-    <textarea id="message" name="message" rows="6" required class="form__textarea" placeholder="Describe your project, timeline, and technical requirements..."></textarea>
-  </div>
-
-  <button type="submit" class="form__submit">Send Message →</button>
-</form>
-
-</div>
-
-## Location
-
-We work with clients across multiple time zones.
-
-Remote-first with on-site availability for bring-up labs, integration testing, and architecture reviews.
+DJLabs Daniel Jasiński<br>
+Tax ID (NIP): 9552578753<br>
+Reg. No. (REGON): 527923998

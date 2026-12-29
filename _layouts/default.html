@@ -1,15 +1,19 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ site.active_lang | default: 'en' }}">
 {% include head.html %}
 <body>
   {% include header.html %}
 
   <main>
-    {{ content }}
+    {% if site.active_lang == 'pl' %}
+      {% comment %} Polish typography: no one-letter words at line ends. {% endcomment %}
+      {{ content | replace: ' w ', ' w&nbsp;' | replace: ' z ', ' z&nbsp;' | replace: ' i ', ' i&nbsp;' | replace: ' o ', ' o&nbsp;' | replace: ' u ', ' u&nbsp;' | replace: ' a ', ' a&nbsp;' | replace: ' W ', ' W&nbsp;' | replace: ' Z ', ' Z&nbsp;' | replace: ' O ', ' O&nbsp;' }}
+    {% else %}
+      {{ content }}
+    {% endif %}
   </main>
 
   {% include footer.html %}
 
-  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>

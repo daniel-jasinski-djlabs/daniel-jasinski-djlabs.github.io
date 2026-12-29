@@ -4,15 +4,15 @@ layout: default
 
 <article>
   <div class="page-header">
-    <div class="container">
-      <h1>{{ page.title }}</h1>
+    <div class="container{% unless page.wide %} container--article{% endunless %}">
+      <h1>{{ page.heading | default: page.title }}</h1>
       {% if page.subtitle %}
         <p>{{ page.subtitle }}</p>
       {% endif %}
     </div>
   </div>
 
-  <div class="container container--article section content">
+  <div class="container{% unless page.wide %} container--article{% endunless %} content">
     {{ content }}
   </div>
 </article>

@@ -1,10 +1,7 @@
 name: DJLabs
 tagline: Inżynieria Systemów Wbudowanych
 description: >-
-  Założona przez eksperta firma konsultingowa w dziedzinie systemów
-  wbudowanych. Specjalistyczna wiedza w zakresie oprogramowania wbudowanego
-  dla systemów medycznych, przemysłowych, motoryzacyjnych i IoT. RTOS,
-  bare-metal firmware, sterowniki urządzeń i architektura wbudowana.
+  Firmware, projekty elektroniki, automatyka i naprawa elektroniki przemysłowej.
 email: contact@djlabs.pl
 regions:
   - Europe

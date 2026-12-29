@@ -1,10 +1,11 @@
 ---
 title: Blog
-subtitle: Technical articles on embedded systems engineering
+subtitle: Notes on firmware, drivers and RTOS internals
 description: >-
-  The DJLabs engineering blog — deep technical articles on,
-  RTOS, device drivers, and embedded software development.
+  DJLabs engineering notes on RTOS internals, device drivers and embedded
+  debugging.
 permalink: /blog/
+wide: true
 lang: en
 ---
 
@@ -21,7 +22,7 @@ lang: en
     {% if visible_posts == 0 %}
       <div class="section__header">
         <h2>{% if site.active_lang == 'pl' %}Wkrótce{% else %}Coming Soon{% endif %}</h2>
-        <p>{% if site.active_lang == 'pl' %}Pracujemy nad naszymi pierwszymi artykułami. Zajrzyj wkrótce po techniczne treści o inżynierii systemów wbudowanych.{% else %}We're working on our first articles. Check back soon for deep technical content on embedded systems engineering.{% endif %}</p>
+        <p>{% if site.active_lang == 'pl' %}Pierwsze artykuły są w przygotowaniu. Pojawią się też w kanale RSS.{% else %}The first articles are being written. The RSS feed will pick them up.{% endif %}</p>
       </div>
     {% endif %}
 
@@ -64,7 +65,7 @@ lang: en
 
     <div class="sidebar__section">
       <h4>{% if site.active_lang == 'pl' %}Subskrybuj{% else %}Subscribe{% endif %}</h4>
-      <p>{% if site.active_lang == 'pl' %}Otrzymuj nowe artykuły w swoim czytniku RSS:{% else %}Get new articles delivered to your feed reader:{% endif %}</p>
+      <p>{% if site.active_lang == 'pl' %}Nowe artykuły przez RSS:{% else %}New articles by RSS:{% endif %}</p>
       <a href="{{ '/blog/feed.xml' | relative_url }}" class="btn btn--secondary btn--small">RSS Feed &rarr;</a>
     </div>
   </aside>
