@@ -4,10 +4,10 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% comment %} Written by hand: jekyll-sitemap leaves out the /pl/ URLs that Polyglot builds. {% endcomment %}
+{% comment %} Written by hand: jekyll-sitemap leaves out the /en/ URLs that Polyglot builds. {% endcomment %}
 {% assign entries = site.html_pages | concat: site.posts | concat: site.authors %}
 {% for p in entries %}{% unless p.sitemap == false or p.url contains '404' %}
   <url><loc>{{ site.url }}{{ p.url }}</loc></url>
-  <url><loc>{{ site.url }}/pl{{ p.url }}</loc></url>
+  <url><loc>{{ site.url }}/en{{ p.url }}</loc></url>
 {% endunless %}{% endfor %}
 </urlset>

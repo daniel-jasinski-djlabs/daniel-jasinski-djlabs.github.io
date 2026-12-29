@@ -10,9 +10,9 @@
       {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}">Blog</a>{% endif %}
     </nav>
     {% if site.active_lang == 'pl' %}
-      <a class="lang" lang="en" hreflang="en" {% static_href %}href="{{ page.url | relative_url }}"{% endstatic_href %}>English</a>
+      <a class="lang" lang="en" hreflang="en" href="{{ page.url | prepend: '/en' | relative_url }}">English</a>
     {% else %}
-      <a class="lang" lang="pl" hreflang="pl" href="{{ page.url | prepend: '/pl' | relative_url }}">Polski</a>
+      <a class="lang" lang="pl" hreflang="pl" {% static_href %}href="{{ page.url | relative_url }}"{% endstatic_href %}>Polski</a>
     {% endif %}
   </div>
 </header>

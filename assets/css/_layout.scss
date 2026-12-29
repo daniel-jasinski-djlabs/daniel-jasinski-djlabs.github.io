@@ -1,10 +1,10 @@
 .container {
-  max-width: 1120px;
+  max-width: 70rem;
   margin: 0 auto;
   padding: 0 var(--spacing-lg);
 }
 
-.container--article { max-width: 960px; }
+.container--article { max-width: 60rem; }
 .section { padding-top: var(--spacing-2xl); padding-bottom: var(--spacing-2xl); }
 
 // Home

@@ -1,10 +1,10 @@
 title: DJLabs
-tagline: Embedded firmware and industrial electronics repair
+tagline: Firmware i automatyka, naprawa elektroniki przemysłowej
 description: >-
-  Embedded engineering company in Poland. Bare-metal and RTOS firmware,
-  industrial electronics repair and automation.
+  Firmware, projekty elektroniki i automatyka oraz naprawa elektroniki
+  przemysłowej i maszyn.
 url: https://djlabs.pl
-lang: en
+lang: pl
 
 # Build settings
 markdown: kramdown
@@ -56,13 +56,17 @@ defaults:
     values:
       layout: author
 
-  # Empty until the first post. Remove these two when the blog starts.
+  # Empty until the first post. Remove these three when the blog starts.
   - scope:
       path: "blog"
     values:
       sitemap: false
   - scope:
       path: "blog.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "blog-pl.md"
     values:
       sitemap: false
 
@@ -74,8 +78,8 @@ plugins:
   - jekyll-polyglot
 
 # Polyglot — multilingual
-languages: ["en", "pl"]
-default_lang: "en"
+languages: ["pl", "en"]
+default_lang: "pl"
 parallel_localization: true
 exclude_from_localization: ["assets", "images", "javascript", "css", "public", "sitemap", "feed.xml", "robots.txt"]
 

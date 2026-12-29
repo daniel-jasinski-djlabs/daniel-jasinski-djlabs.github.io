@@ -11,6 +11,6 @@ bio_pl: >-
   Inżynier systemów wbudowanych z ponad dziesięcioletnim doświadczeniem
   w bare-metal, RTOS i sterownikach. Naprawia też elektronikę przemysłową
   i pracuje przy automatyce maszyn.
-lang: en
+lang: pl
 sitemap: false
 ---

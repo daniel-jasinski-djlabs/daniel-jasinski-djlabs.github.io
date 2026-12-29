@@ -1,6 +1,10 @@
 *, *::before, *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html {
+  -webkit-text-size-adjust: 100%;
+
+  @media (min-width: 761px) { font-size: 87.5%; }
+}
 
 body {
   margin: 0;

@@ -25,6 +25,10 @@ Site available at `http://localhost:4000`.
 - `assets/` — CSS (SCSS) and self-hosted Barlow fonts (OFL)
 - `blog/` — Blog listing and category/tag pages
 
+## Languages
+
+Polish is the default and lives at `/` (`*-pl.md`). English lives under `/en/` (`*.md`). `redirects/` forwards the old `/pl/` addresses.
+
 ## Deployment
 
 Push to `main` branch. GitHub Pages builds and deploys automatically.
