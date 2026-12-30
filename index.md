@@ -13,7 +13,10 @@ permalink: /
   <p>DJLabs is an engineering company in Poland. We write firmware and design electronics for new devices, and repair the electronics and control systems of industrial machines.</p>
   <div>
     <p>Send a short description of the fault or project, with photos or logs if you have them.</p>
-    <a class="btn" href="mailto:contact@djlabs.pl">contact@djlabs.pl</a>
+    <div class="intro__actions">
+      <a class="btn" href="tel:+48780896079">+48&nbsp;780&nbsp;896&nbsp;079</a>
+      <a class="btn" href="mailto:contact@djlabs.pl">contact@djlabs.pl</a>
+    </div>
   </div>
 </div>
 

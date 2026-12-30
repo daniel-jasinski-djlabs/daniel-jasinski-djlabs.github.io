@@ -8,7 +8,8 @@ permalink: /contact/
 lang: en
 ---
 
-<p class="email"><a href="mailto:contact@djlabs.pl">contact@djlabs.pl</a></p>
+<p class="email"><a href="mailto:contact@djlabs.pl">contact@djlabs.pl</a><br>
+<a href="tel:+48780896079">+48&nbsp;780&nbsp;896&nbsp;079</a></p>
 
 ## Repairs and faults
 

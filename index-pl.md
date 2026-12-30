@@ -13,7 +13,10 @@ permalink: /
   <p>DJLabs to firma inżynierska. Projektujemy elektronikę i oprogramowanie nowych urządzeń oraz naprawiamy elektronikę i układy sterowania maszyn przemysłowych.</p>
   <div>
     <p>Prosimy o krótki opis usterki lub projektu, w miarę możliwości ze zdjęciami albo logami.</p>
-    <a class="btn" href="mailto:contact@djlabs.pl">contact@djlabs.pl</a>
+    <div class="intro__actions">
+      <a class="btn" href="tel:+48780896079">+48&nbsp;780&nbsp;896&nbsp;079</a>
+      <a class="btn" href="mailto:contact@djlabs.pl">contact@djlabs.pl</a>
+    </div>
   </div>
 </div>
 

@@ -26,6 +26,8 @@ Części wycofane z produkcji
 ## Zgłoszenie usterki
 {: #co-przyslac}
 
+Usterkę można zgłosić telefonicznie, <a href="tel:+48780896079">+48&nbsp;780&nbsp;896&nbsp;079</a>, lub e-mailem. Potrzebne informacje:
+
 - Producent i typ maszyny lub modułu, zdjęcie tabliczki znamionowej
 - Kody alarmów, objawy i okoliczności ich występowania
 - Zdjęcia uszkodzonego modułu i jego podłączenia

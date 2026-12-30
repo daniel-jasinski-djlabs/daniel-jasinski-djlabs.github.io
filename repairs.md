@@ -26,6 +26,8 @@ Discontinued parts
 ## Reporting a fault
 {: #what-to-send}
 
+Faults can be reported by phone, <a href="tel:+48780896079">+48&nbsp;780&nbsp;896&nbsp;079</a>, or by email. Please provide:
+
 - Make and type of the machine or module, photo of the nameplate
 - Alarm codes, symptoms and when they occur
 - Photos of the faulty module and how it is connected
